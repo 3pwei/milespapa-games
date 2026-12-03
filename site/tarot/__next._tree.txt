@@ -2,4 +2,4 @@
 :HL["/tarot/_next/static/chunks/1u_4tby3l1enl.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"UgQnx7vghWlYQevRTofMX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SNXhKVLKHBycpckjgVBSV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
