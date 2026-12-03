@@ -1,5 +1,5 @@
 :HL["/tarot/_next/static/chunks/0xcpiv57-xlb2.css","style"]
-:HL["/tarot/_next/static/chunks/1gjhsnk7unxsl.css","style"]
+:HL["/tarot/_next/static/chunks/37q62z5256w4y.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Aj_bqGGv0AF_LdaQ4iCWm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5-TVwl2yZY4SXk98KasNY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
